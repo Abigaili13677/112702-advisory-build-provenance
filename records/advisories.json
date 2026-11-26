@@ -1,0 +1,21 @@
+[
+  {
+    "id": "notice-T",
+    "component": "vendor/parcel-codec",
+    "affected": [
+      "1.1.0",
+      "1.5.2"
+    ],
+    "condition": "reports",
+    "fix_ref": "fix-t"
+  },
+  {
+    "id": "scope-correction",
+    "for": "notice-T",
+    "affected": [
+      "1.2.0",
+      "1.5.2"
+    ],
+    "received_day": 9
+  }
+]

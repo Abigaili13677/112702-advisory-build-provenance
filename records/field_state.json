@@ -1,0 +1,41 @@
+[
+  {
+    "id": "active-1",
+    "site": "first",
+    "unit": "u-1",
+    "digest": "pkg-bb",
+    "feature": "reports",
+    "enabled": true
+  },
+  {
+    "id": "loaded-2",
+    "site": "second",
+    "unit": "u-2",
+    "transport": "loaded_component",
+    "component": "vendor/parcel-codec",
+    "version": "1.4.0",
+    "feature": "reports"
+  },
+  {
+    "id": "patch-a",
+    "from": "pkg-bb",
+    "to": "pkg-aa",
+    "expected": [
+      "u-1",
+      "u-3"
+    ]
+  },
+  {
+    "id": "ack-1",
+    "unit": "u-1",
+    "digest": "pkg-aa",
+    "stage": "installed"
+  },
+  {
+    "id": "mitigate-3",
+    "unit": "u-3",
+    "reports_disabled": true,
+    "verified": true,
+    "expires_day": 8
+  }
+]

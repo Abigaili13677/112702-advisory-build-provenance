@@ -1,0 +1,27 @@
+[
+  {
+    "id": "build-a",
+    "digest": "pkg-aa",
+    "branch": "maintenance",
+    "component": "vendor/parcel-codec",
+    "version": "1.4.0",
+    "changes": [
+      "fix-t"
+    ],
+    "attested": true
+  },
+  {
+    "id": "build-b",
+    "digest": "pkg-bb",
+    "branch": "formal",
+    "component": "vendor/parcel-codec",
+    "version": "1.4.0",
+    "changes": []
+  },
+  {
+    "id": "alias-b",
+    "name": "parcel-codec",
+    "origin": "independent",
+    "version": "1.4.0"
+  }
+]
